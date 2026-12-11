@@ -1,0 +1,6 @@
+Use this statement only after the files are publicly accessible and checked at the repository URL.
+
+Data availability
+The available archived data supporting this study, including episode-level training records, retained evaluation records, reward-design specifications and experiment configurations, together with data-verification and summary-analysis code, are available in the GitHub repository at https://github.com/tkaraca/Hierarchical-Reward-Design-with-Large-Language-Models. The repository documents the scope of the release and any limitations in the retained experimental records.
+
+For a permanent identifier, archive a tagged GitHub release with Zenodo and add its DOI after issuance. No DOI has been assigned by this local packaging step.

@@ -1,0 +1,30 @@
+{
+  "status": "passed",
+  "manifest_files_checked": 2981,
+  "uncompressed_bytes_checked": 1512354859,
+  "zip_parts": {
+    "HRD_data_001.zip": 19484213,
+    "HRD_data_002.zip": 19030369,
+    "HRD_data_003.zip": 19451357,
+    "HRD_data_004.zip": 18968149,
+    "HRD_data_005.zip": 19494681,
+    "HRD_data_006.zip": 19441419,
+    "HRD_data_007.zip": 19497152,
+    "HRD_data_008.zip": 5834596
+  },
+  "compressed_part_sha256": {
+    "HRD_data_001.zip": "a141ddd755f7263f9e931e18aa52e670b321fa67cd8b9260dec06a40254ce3d4",
+    "HRD_data_002.zip": "9d76f5bff81a3e1dc49d64fe1f3286d443e1ee47184aaa3e65039caeaa512558",
+    "HRD_data_003.zip": "9ac0dd5751d0aa2ea1251b0868e4d867706e8cdffb89354cb82f14d0928ca457",
+    "HRD_data_004.zip": "2c035675ad397da52e32001959ca53b2e540c6cc93f4936e09887b070e5d33f4",
+    "HRD_data_005.zip": "4a3bc57915b1c9ae708409adfda02c4d008538e6476c6823445b0f429f579776",
+    "HRD_data_006.zip": "388c5b4dbf4b13653d61e3f007f12fe4653ef8ed7b12c8a48a8804fb5727bd06",
+    "HRD_data_007.zip": "23561ced7ac65fea765101e63b3a9cbf9c574a6ec4a79c60dd816c007f817024",
+    "HRD_data_008.zip": "c2955b26b8fa867551e8e355dd8633cc4d73b9c0bcbdd6a7f121f00152bbdcce"
+  },
+  "compressed_part_manifest": "PARTS.csv",
+  "all_parts_at_most_20000000_bytes": true,
+  "unmanifested_zip_members": {},
+  "unreferenced_sibling_zip_files": [],
+  "scope": "All manifest files were checked against their supplied SHA-256, byte length, and ZIP CRC. source_sha256 records original-source provenance; transformed files need not have that original hash."
+}

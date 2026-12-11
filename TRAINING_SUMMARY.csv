@@ -1,0 +1,13 @@
+﻿trial,frozen_versions_expected,raw_versions_read,episode_rows_total,selected_best100_version,best100_successes,best100_episodes,best100_rate,same_version_last20_successes,same_version_last20_episodes,same_version_last20_rate,latest_version,latest_last100_successes,latest_last100_episodes,latest_last100_rate,best100_tied_versions,tie_selection
+trial_005_DoorKey8x8,2,2,2000,001,100,100,1.0,20,20,1.0,001,100,100,1.0,001,paper_audit_selected_version
+trial_007_UnlockPickup,7,7,9000,004,100,100,1.0,20,20,1.0,006,100,100,1.0,004;006,paper_audit_selected_version
+trial_008_KeyCoridoor,35,35,81850,019,85,100,0.85,19,20,0.95,034,84,100,0.84,019,paper_audit_selected_version
+trial_009_FourRooms,23,23,67000,005,76,100,0.76,18,20,0.9,022,76,100,0.76,005;007;008;010;012;014;016;018;020;022,paper_audit_selected_version
+trial_010_MultyRoomsN6,17,17,49000,006,91,100,0.91,18,20,0.9,016,2,100,0.02,006,paper_audit_selected_version
+trial_013_ObstructedMaze2Dlh,50,50,50000,000,24,100,0.24,4,20,0.2,049,0,100,0.0,000;003,paper_audit_selected_version
+trial_014_FetchReachv1,14,14,38000,009,100,100,1.0,20,20,1.0,013,98,100,0.98,009,paper_audit_selected_version
+trial_016_FetchPushv1,74,74,211000,072,83,100,0.83,16,20,0.8,073,43,100,0.43,072,paper_audit_selected_version
+trial_019_FetchSlidev1,45,45,65000,031,3,100,0.03,1,20,0.05,044,2,100,0.02,031,paper_audit_selected_version
+trial_020_FetchPickAndPlacev1,36,36,68000,005,7,100,0.07,2,20,0.1,035,3,100,0.03,005;011,paper_audit_selected_version
+trial_021_FetchPickAndPlacev1_AACHER_A10C10,40,40,80000,005,7,100,0.07,2,20,0.1,039,4,100,0.04,005;011;038,paper_audit_selected_version
+trial_022_FetchPickAndPlacev1_A10C10_HER,37,37,105000,005,7,100,0.07,3,20,0.15,036,3,100,0.03,005;015;020,paper_audit_selected_version
